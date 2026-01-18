@@ -328,6 +328,20 @@ const NeonGameInterface: React.FC<NeonGameInterfaceProps> = ({
               <div className="absolute inset-0 bg-gradient-to-r from-amber-500/0 via-amber-400/30 to-amber-500/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700" />
               <div className="absolute inset-0 bg-gradient-to-b from-amber-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </a>
+
+            {/* Interactive Game */}
+            <a
+              href="https://beautiful-sawine-e210e5.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Interactive Game - Opens external link"
+              className="group relative inline-flex items-center px-8 py-3.5 rounded-xl bg-black/70 border-2 border-emerald-500/60 text-emerald-300 font-bold text-lg overflow-hidden transition-all duration-300 hover:border-emerald-300 hover:text-white hover:shadow-[0_0_30px_rgba(16,185,129,0.5),0_0_60px_rgba(16,185,129,0.2),inset_0_0_30px_rgba(16,185,129,0.1)] hover:scale-105"
+            >
+              <Play className="mr-3 w-6 h-6 group-hover:animate-pulse" />
+              <span className="relative z-10">Interactive Game</span>
+              <div className="absolute inset-0 bg-gradient-to-r from-emerald-500/0 via-emerald-400/30 to-emerald-500/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700" />
+              <div className="absolute inset-0 bg-gradient-to-b from-emerald-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+            </a>
           </div>
         </div>
 
